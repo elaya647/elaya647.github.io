@@ -1,1 +1,39 @@
+<!-- File 1 of 2: index.html -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Visiting Northgate Clinic</title>
+    <style>
+      h1 { color: navy; }
+      .notice { backround-color: #fef3c7; }
+      .warning { color: #b91c1c; } 
+      #ward-3 { color: #9a3412; } 
+      li:last-child { border-bottom: none; }
+      a { color: #475569; text-decoration: none; }
+    </style>
+    <link rel="stylesheet" href="styles/site.css">
+  </head>
+  <body>
+    <!-- Case 1: the colour of this heading -->
+    <h1 id="page-title" style="color: #1e3a8a">Visiting the clinic</h1>
 
+    <!-- Case 2: the backround colour of this paragraph -->
+    <!-- Case 3: the colour of the sentence in the span -->
+    <p class="notice" style="color: #334155">Visitors under 12 must come with an adult.
+      <span class="warning">Ward 3 is closed to visitors after noon.</span></p>
+
+    <h2>Visiting hours</h2>
+    <ul>
+      <li class="ward">Ward 1: 2pm to 8pm</li>
+      <li class="ward">Ward 2: 2pm to 8pm</li>
+      <!-- Case 4: the colour of this item -->
+      <li class="ward" id="ward-3" style="font-weight: bold">Ward 3: 10am to noon</li>
+      <!-- Case 5: the bottom border of this item -->
+      <li class="ward">Ward 4: 10am to 6pm</li>
+    </ul>
+
+    <!-- Case 6: the colour of this link while the pointer is over it -->
+    <p><a href="leaflets.html">Patient leaflets</a></p>
+  </body>
+</html>
